@@ -1,8 +1,10 @@
-## **EzTax**
-##### Modern, configurable tax system for Vault-based Minecraft economies
-###### Bukkit, Spigot, Paper, or Purpur 1.7–1.21.x • Java 8+ • Vault required • Integrates with [EzEconomy](https://modrinth.com/plugin/ezeconomy) and any Vault provider
+# **EzTax Wiki**
 
-**Why EzTax?**
+**Overview**
+
+* Link 1
+
+**Features**
 
 * **Transaction Taxes** – Deducts a configurable percentage or flat fee from deposits, withdrawals, and payments
 * **Wealth Tax** – Periodically taxes players above a configurable balance threshold
