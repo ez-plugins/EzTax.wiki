@@ -2,7 +2,9 @@
 
 **Overview**
 
-* Link 1
+* [Configuration](https://github.com/ez-plugins/EzTax/wiki/Configuration)
+* [Commands](https://github.com/ez-plugins/EzTax/wiki/Commands)
+* [Permissions](https://github.com/ez-plugins/EzTax/wiki/Permissions)
 
 **Features**
 
